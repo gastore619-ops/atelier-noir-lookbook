@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/lookbook", "destination": "/" },
+    { "source": "/lookbook/:path*", "destination": "/:path*" }
+  ]
+}
